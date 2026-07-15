@@ -1,0 +1,107 @@
+{
+  "hardware": {
+    "cpu": "AMD EPYC 9354P 32-Core Processor",
+    "cores": 8,
+    "gpu": "none (CPU-only run)",
+    "torch": "2.13.0+cpu",
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.39"
+  },
+  "device": "cpu",
+  "asr": {
+    "model": "faster-whisper large-v3",
+    "compute": "int8"
+  },
+  "speaker_encoder": "resemblyzer GE2E d-vector",
+  "reference_clip": "refs/shivangee_ref_24k.wav",
+  "asr_noise_floor": {
+    "hi": 0.24
+  },
+  "reference_asr_hyp": "NJE Wealth या NJE Wealth MF अकाउंट में अपना अकाउंट ओपन करने के लिए  पहले Transact पर जाए फिर Mutual Funds फिर Purchase या Buy या SIP पर जा करके  आप वहाँ से Scheme Select कर सकते हैं और उसके आगे का Process मैं आपको आगे बताते हूँ",
+  "records": [
+    {
+      "pipeline": "higgs",
+      "lang": "en",
+      "tier": "short",
+      "trial": 1,
+      "status": "ok",
+      "words": 11,
+      "wav": "outputs/higgs/en_short.wav",
+      "ttfa_s": null,
+      "total_s": 121.019,
+      "audio_s": 3.32,
+      "rtf": 36.451,
+      "wer": 0.0,
+      "cosine": 0.8862,
+      "asr_hyp": "Please open your account and select a scheme before you continue.",
+      "signal": {
+        "rms": 0.06096,
+        "peak": 0.4457,
+        "silence_ratio": 0.295,
+        "clipped": false
+      },
+      "meta": {
+        "mode": "batch",
+        "dtype": "cpu",
+        "max_new_tokens": 768
+      }
+    },
+    {
+      "pipeline": "higgs",
+      "lang": "ar",
+      "tier": "short",
+      "trial": 1,
+      "status": "ok",
+      "words": 11,
+      "wav": "outputs/higgs/ar_short.wav",
+      "ttfa_s": null,
+      "total_s": 230.079,
+      "audio_s": 6.56,
+      "rtf": 35.073,
+      "wer": 0.6364,
+      "cosine": 0.9167,
+      "asr_hyp": "من فضلك افتح حسابك وافتح انصات استثمار قبل ان تكمل الميليا.  بيني دي اسكت",
+      "signal": {
+        "rms": 0.08708,
+        "peak": 0.7166,
+        "silence_ratio": 0.354,
+        "clipped": false
+      },
+      "meta": {
+        "mode": "batch",
+        "dtype": "cpu",
+        "max_new_tokens": 768
+      }
+    },
+    {
+      "pipeline": "higgs",
+      "lang": "hi",
+      "tier": "short",
+      "trial": 1,
+      "status": "ok",
+      "words": 11,
+      "wav": "outputs/higgs/hi_short.wav",
+      "ttfa_s": null,
+      "total_s": 176.934,
+      "audio_s": 4.4,
+      "rtf": 40.212,
+      "wer": 0.2727,
+      "cosine": 0.9134,
+      "asr_hyp": "क्रिपिया अपना खाता खोलिये और आगे बढ़ने से पहले योजना चुनिये.",
+      "signal": {
+        "rms": 0.10278,
+        "peak": 0.8147,
+        "silence_ratio": 0.255,
+        "clipped": false
+      },
+      "meta": {
+        "mode": "batch",
+        "dtype": "cpu",
+        "max_new_tokens": 768
+      }
+    }
+  ],
+  "scored_externally": true,
+  "rescored": true,
+  "rescore_note": "WER recomputed from stored asr_hyp after fixing normalize(): the old [^\\w\\s] punctuation strip was deleting Devanagari matras and Arabic harakat. Audio was NOT regenerated; transcripts are verbatim from the original run."
+}

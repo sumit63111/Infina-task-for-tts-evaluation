@@ -1,0 +1,19 @@
+# Install order matters. CPU-only torch first, from the PyTorch CPU index:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+# Then:
+#   pip install -r requirements.txt
+#
+# Pins that are NOT arbitrary (each one cost a real debugging cycle):
+#   transformers==4.57.1 -> coqui-tts 0.27.5 declares >=4.57 but imports
+#                           `isin_mps_friendly`, removed in transformers 5.x.
+#   torchcodec           -> required for audio IO from torch 2.9 onward.
+coqui-tts==0.27.5
+# XTTS calls a Spacy-backed sentence splitter for long inputs; without it
+# enable_text_splitting=True raises ImportError only on long text, so short
+# clips pass and your paragraph tier silently fails.
+spacy==3.8.14
+transformers==4.57.1
+torchcodec
+faster-whisper==1.2.1
+resemblyzer==0.1.4
+soundfile

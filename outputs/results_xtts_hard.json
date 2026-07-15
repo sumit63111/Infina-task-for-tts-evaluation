@@ -1,0 +1,80 @@
+{
+  "hardware": {
+    "cpu": "AMD EPYC 9354P 32-Core Processor",
+    "cores": 8,
+    "gpu": "none (CPU-only run)",
+    "torch": "2.13.0+cpu",
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.39"
+  },
+  "device": "cpu",
+  "asr": {
+    "model": "faster-whisper large-v3",
+    "compute": "int8"
+  },
+  "speaker_encoder": "resemblyzer GE2E d-vector",
+  "reference_clip": "refs/shivangee_ref_24k.wav",
+  "asr_noise_floor": {
+    "hi": 0.24
+  },
+  "reference_asr_hyp": "NJE Wealth या NJE Wealth MF अकाउंट में अपना अकाउंट ओपन करने के लिए  पहले Transact पर जाए फिर Mutual Funds फिर Purchase या Buy या SIP पर जा करके  आप वहाँ से Scheme Select कर सकते हैं और उसके आगे का Process मैं आपको आगे बताते हूँ",
+  "records": [
+    {
+      "pipeline": "xtts_v2",
+      "lang": "en",
+      "tier": "hard",
+      "trial": 1,
+      "status": "ok",
+      "words": 24,
+      "wav": "outputs/xtts_v2/en_hard.wav",
+      "ttfa_s": 2.69,
+      "total_s": 37.094,
+      "audio_s": 9.653,
+      "rtf": 3.843,
+      "wer": 0.8462,
+      "cosine": 0.881,
+      "asr_hyp": "Your folio 27635237 was created 5-2-2-",
+      "signal": {
+        "rms": 0.10053,
+        "peak": 0.8766,
+        "silence_ratio": 0.33,
+        "clipped": false
+      },
+      "meta": {
+        "n_chunks": 11,
+        "cond_s": 0.5678979866206646,
+        "mode": "stream"
+      }
+    },
+    {
+      "pipeline": "xtts_v2",
+      "lang": "ar",
+      "tier": "hard",
+      "trial": 1,
+      "status": "ok",
+      "words": 21,
+      "wav": "outputs/xtts_v2/ar_hard.wav",
+      "ttfa_s": 2.81,
+      "total_s": 189.854,
+      "audio_s": 23.221,
+      "rtf": 8.176,
+      "wer": 0.8636,
+      "cosine": 0.8805,
+      "asr_hyp": "تم إيداع مبلغ 25 نوبيا في حسانك رقم 27 مليون و 635 و 35  تاريخ 13 يوليو 2017 و 30 بي تاريخ 13 يوليو 2019  صافي قيمة الأصول خلال 24 ساعة",
+      "signal": {
+        "rms": 0.12444,
+        "peak": 0.9754,
+        "silence_ratio": 0.214,
+        "clipped": false
+      },
+      "meta": {
+        "n_chunks": 26,
+        "cond_s": 0.5678979866206646,
+        "mode": "stream"
+      }
+    }
+  ],
+  "rescored": true,
+  "rescore_note": "WER recomputed from stored asr_hyp after fixing normalize(): the old [^\\w\\s] punctuation strip was deleting Devanagari matras and Arabic harakat. Audio was NOT regenerated; transcripts are verbatim from the original run.",
+  "note": "hard-tier only. The long-tier records from this run failed with the spacy ImportError and were re-run into results_xtts_long.json after installing spacy. This run was CPU-idle and its timings are valid."
+}

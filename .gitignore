@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Virtualenvs (~4.1 GB combined — never commit these; requirements.txt +
+# requirements-lock.txt are what make the run reproducible)
+# ---------------------------------------------------------------------------
+.venv/
+.venv-higgs/
+venv/
+env/
+
+# ---------------------------------------------------------------------------
+# Secrets. Nothing in this project needs a key at runtime (all generation and
+# evaluation is local + open-source), so any .env here is an accident.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# ---------------------------------------------------------------------------
+# Model weights / caches. ~25 GB of Higgs + XTTS + Whisper checkpoints live in
+# ~/.cache/huggingface. They are pulled on first run — pinned by revision in
+# pipelines/higgs_audio.py — and must not be vendored.
+# ---------------------------------------------------------------------------
+.cache/
+*.safetensors
+*.ckpt
+*.pth
+*.bin
+models/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Kept ON PURPOSE (do not add these to the ignore list):
+#   outputs/**.wav          the generated clips — they ARE the deliverable
+#   outputs/results*.json   raw measurements behind every number in RESULTS.md
+#   refs/*.wav              reference renders needed to reproduce the cloning
+#   docs/mos_sheet.csv      blind listening sheet
+#   docs/mos_key.csv        the un-blinding key
+# ---------------------------------------------------------------------------
