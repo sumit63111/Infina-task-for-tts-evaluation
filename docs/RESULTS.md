@@ -9,7 +9,7 @@
 - **torch:** 2.13.0+cpu | **python:** 3.12.3
 - **ASR (round-trip WER judge):** faster-whisper large-v3 (int8)
 - **Speaker similarity:** resemblyzer GE2E d-vector
-- **Reference clip:** `refs/shivangee_ref_24k.wav`
+- **Reference clip:** `refs/cloning_24k.wav`
 
 ## ASR noise floor (the control)
 

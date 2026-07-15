@@ -166,7 +166,7 @@ Full discussion in [docs/WRITEUP.md](docs/WRITEUP.md).
   benchmark; a blocker for shipping.
 - **Higgs Audio v2:** repository code is Apache-2.0. Verify the model-weights
   card separately before commercial use.
-- **Reference voice:** `ShivangeeFast.wav` is used with the speaker's consent for
+- **Reference voice:** `cloning.wav` is used with the speaker's consent for
   this evaluation. No third-party voice was cloned.
 - **Closed tools:** none used for speech generation. All generation is
   open-source and local; evaluation (Whisper, Resemblyzer) is likewise local and

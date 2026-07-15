@@ -34,7 +34,7 @@ from .metrics import ASR, SpeakerEncoder, signal_stats, wer
 from .texts import LANGS, REFERENCE_TRANSCRIPT, TEXTS, TIERS, word_count
 
 ROOT = Path(__file__).resolve().parent.parent
-REF_24K = ROOT / "refs" / "shivangee_ref_24k.wav"
+REF_24K = ROOT / "refs" / "cloning_24k.wav"
 OUT = ROOT / "outputs"
 DOCS = ROOT / "docs"
 

@@ -18,7 +18,7 @@ from .metrics import ASR, SpeakerEncoder, wer
 from .texts import REFERENCE_TRANSCRIPT, TEXTS
 
 ROOT = Path(__file__).resolve().parent.parent
-REF_24K = ROOT / "refs" / "shivangee_ref_24k.wav"
+REF_24K = ROOT / "refs" / "cloning_24k.wav"
 
 
 def main():

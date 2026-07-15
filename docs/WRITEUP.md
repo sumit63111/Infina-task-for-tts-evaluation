@@ -25,7 +25,7 @@ for English and Hindi, XTTS-v2 for Arabic, deployed on GPU.**
 | **Engines** | XTTS-v2 (`coqui-tts` 0.27.5) · Higgs Audio v2 3B (`boson_multimodal` @ git, model rev `10840182ca`) |
 | **ASR judge** | faster-whisper large-v3, int8 |
 | **Speaker sim** | Resemblyzer GE2E d-vector cosine |
-| **Reference voice** | `ShivangeeFast.wav`, 14.5 s, Hindi, used with the speaker's consent |
+| **Reference voice** | `cloning.wav`, 14.5 s, Hindi, used with the speaker's consent |
 | **Closed tools** | **None.** All generation *and* all evaluation is open-source and local. |
 
 Corpus (`bench/texts.py`), three tiers per language: **short** (~10 words, the §3

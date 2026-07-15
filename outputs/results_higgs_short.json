@@ -13,7 +13,7 @@
     "compute": "int8"
   },
   "speaker_encoder": "resemblyzer GE2E d-vector",
-  "reference_clip": "refs/shivangee_ref_24k.wav",
+  "reference_clip": "refs/cloning_24k.wav",
   "asr_noise_floor": {
     "hi": 0.24
   },

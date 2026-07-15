@@ -58,7 +58,7 @@ MODEL_REVISION = "10840182ca"  # 2025-07-28, last commit before trfms-support
 AUDIO_TOKENIZER_REVISION = "9d4988fbd4ad"  # 2025-07-22, last pre-migration commit
 
 # Higgs clones in-context: it needs the transcript of the reference clip so it
-# can align text->voice. This is the real transcript of ShivangeeFast.wav.
+# can align text->voice. This is the real transcript of cloning.wav.
 REF_TRANSCRIPT = (
     "NJ E-Wealth या NJ E-Wealth MF account में अपना account open करने के लिए पहले "
     "transact पर जाइए, फिर mutual funds, फिर purchase या buy या SIP पर जाकर के आप "
