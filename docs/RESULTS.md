@@ -38,7 +38,7 @@ Targets: TTFA ≤0.5s · full-clip ≤2s · RTF ≤0.5 · WER ≤10% · cosine �
 | Arabic (MSA) | hard | 1 | 2.81 ❌ | 189.85 ❌ | 23.22 | 8.18 ❌ | 86.4% ❌ | 0.880 ✅ | **1/4** |
 | Arabic (MSA) | long | 1 | 3.14 ❌ | 82.85 ❌ | 18.25 | 4.54 ❌ | 9.1% ✅ | 0.928 ✅ | **2/4** |
 | Arabic (MSA) | short | 3 | 2.55 ±0.11 ❌ | 20.40 ±2.21 ❌ | 6.10 ±0.34 | 3.33 ±0.19 ❌ | 0.0% ✅ | 0.893 ±0.003 ✅ | **2/4** |
-| English | hard | 1 | 2.69 ❌ | 37.09 ❌ | 9.65 | 3.84 ❌ | 84.6% ❌ | 0.881 ✅ | **1/4** |
+| English | hard | 1 | 3.04 ❌ | 190.16 ❌ | 22.20 | 8.57 ❌ | 53.8% ❌ | 0.866 ✅ | **1/4** |
 | English | long | 1 | 3.89 ❌ | 100.47 ❌ | 17.88 | 5.62 ❌ | 4.3% ✅ | 0.898 ✅ | **2/4** |
 | English | short | 3 | 2.59 ±0.13 ❌ | 16.05 ±5.00 ❌ | 4.26 ±0.61 | 3.70 ±0.75 ❌ | 0.0% ✅ | 0.843 ±0.011 ✅ | **2/4** |
 | Hindi | hard | 1 | 4.64 ❌ | 127.31 ❌ | 19.04 | 6.69 ❌ | 58.0% ❌ | 0.905 ✅ | **1/4** |
@@ -54,7 +54,7 @@ Verbatim round-trip transcripts (this is the evidence behind the WER column):
 | higgs | en | short | Please open your account and select a scheme before you continue. |
 | higgs | ar | short | من فضلك افتح حسابك وافتح انصات استثمار قبل ان تكمل الميليا.  بيني دي اسكت |
 | higgs | hi | short | क्रिपिया अपना खाता खोलिये और आगे बढ़ने से पहले योजना चुनिये. |
-| xtts_v2 | en | hard | Your folio 27635237 was created 5-2-2- |
+| xtts_v2 | en | hard | Your Portfolio ₹27,635,237 was credited with ₹45,250 on 13 July, 2026.  An Anjali from 24 Hours Woken 24 Hours |
 | xtts_v2 | ar | hard | تم إيداع مبلغ 25 نوبيا في حسانك رقم 27 مليون و 635 و 35  تاريخ 13 يوليو 2017 و 30 بي تاريخ 13 يوليو 2019  صافي |
 | xtts_v2 | hi | hard | अपना आकांट ओपन करने के लिए पहले प्राजाक पर जाइए  फिर मुख्या और फुन्स फिर उच्छा सेया बुरी या शिक्पा चाकर के लिए |
 | xtts_v2 | en | long | To open your investment account, first go to the Transacts section, then choose Mutual  Funds.  From there, yo |

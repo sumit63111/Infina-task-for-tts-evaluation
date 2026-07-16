@@ -35,8 +35,9 @@ orthographic variance) where XTTS-v2 genuinely garbles (57.6% ±18.7). Higgs win
 speaker similarity in all three languages (0.886–0.917 vs 0.843–0.893). The
 recommendation is therefore a **per-language router — Higgs Audio v2 for English
 and Hindi, XTTS-v2 for Arabic — on GPU, with no CPU deployment**. The largest
-caveat: **numbers break XTTS-v2 badly** (84.6% EN / 86.4% AR on the folio-and-
-amounts tier), which is the tier closest to the real product; and XTTS-v2's
+caveat: **numbers break XTTS-v2 badly** (53.8% EN / 86.4% AR / 58.0% HI on the
+folio-and-amounts tier — truncating, looping, or hallucinating dates, differently
+on every run), which is the tier closest to the real product; and XTTS-v2's
 **CPML licence is non-commercial**, so the best Arabic engine I found is one
 Infinia cannot ship. Arabic is an open problem, and I say so.
 

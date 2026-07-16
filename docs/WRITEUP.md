@@ -167,14 +167,26 @@ errors.
 
 ## 5. Where it breaks — failure modes
 
-- **Numbers destroy XTTS-v2.** The `hard` tier (folio numbers, amounts, dates) is
-  the worst result in the whole matrix: **English 84.6%**, **Arabic 86.4%**.
-  English *truncates mid-sentence* — `"Your folio 27635237 was created 5-2-2-"` and
-  then simply stops (9.7 s of audio for a 24-word sentence). Arabic *loops and
-  hallucinates dates* — inventing `13 يوليو 2017` and `13 يوليو 2019`, neither in
-  the source. For a fintech voice agent reading folio numbers and amounts aloud,
-  **this is the single most disqualifying result here**, and it's the tier closest
-  to the real product.
+- **Numbers destroy XTTS-v2, and they break it a different way every run.** The
+  `hard` tier (folio numbers, amounts, dates) is the worst result in the matrix:
+  **English 53.8%**, **Arabic 86.4%**, **Hindi 58.0%**. Across three runs of the
+  *same* English sentence I observed three *distinct* failure modes:
+
+  | run | WER | failure |
+  |---|---|---|
+  | 1 | 84.6% | **truncates** — `"Your folio 27635237 was created 5-2-2-"` then stops dead (9.7 s of audio for 24 words) |
+  | 2 | 50.0% | **garbles the name clause** — `"Anjali from NJ E-Wealth will confirm the NAV"` → `"ain't showing from informing and they have"` |
+  | 3 | 53.8% | **loops** — `"An Anjali from 24 Hours Woken 24 Hours"` |
+
+  Arabic *hallucinates dates* — inventing `13 يوليو 2017` and `13 يوليو 2019`,
+  neither in the source. (Runs 1 and 2 used a slightly different name in the
+  sentence; the committed `texts.py` and `results_xtts_enhard.json` correspond to
+  run 3. The instability is the point, and it is not name-specific.)
+
+  For a fintech voice agent that must read folio numbers and rupee amounts aloud,
+  **this is the single most disqualifying result here** — and it is the tier
+  closest to the actual product. It is not a tuning problem; the model is
+  non-deterministically unsafe on exactly the content that matters most.
 - **XTTS-v2 Hindi is not usable** at 57.6% ±18.7 (short), 61.9% (long), 58.0%
   (hard) — well above the 24% code-mix floor.
 - **Higgs Arabic is not usable** at 63.6% with hallucinated trailing audio.

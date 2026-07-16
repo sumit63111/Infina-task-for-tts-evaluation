@@ -27,7 +27,7 @@ TEXTS = {
         ),
         "hard": (
             "Your folio 27635237 was credited with 45,250 rupees on 13 July 2026, and "
-            "Shivangee from NJ E-Wealth will confirm the NAV within 24 hours."
+            "Anjali from NJ E-Wealth will confirm the NAV within 24 hours."
         ),
     },
     "ar": {

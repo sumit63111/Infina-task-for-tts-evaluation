@@ -1,0 +1,50 @@
+{
+  "hardware": {
+    "cpu": "AMD EPYC 9354P 32-Core Processor",
+    "cores": 8,
+    "gpu": "none (CPU-only run)",
+    "torch": "2.13.0+cpu",
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.39"
+  },
+  "device": "cpu",
+  "asr": {
+    "model": "faster-whisper large-v3",
+    "compute": "int8"
+  },
+  "speaker_encoder": "resemblyzer GE2E d-vector",
+  "reference_clip": "refs/cloning_24k.wav",
+  "asr_noise_floor": {
+    "hi": 0.24
+  },
+  "reference_asr_hyp": "NJE Wealth या NJE Wealth MF अकाउंट में अपना अकाउंट ओपन करने के लिए  पहले Transact पर जाए फिर Mutual Funds फिर Purchase या Buy या SIP पर जा करके  आप वहाँ से Scheme Select कर सकते हैं और उसके आगे का Process मैं आपको आगे बताते हूँ",
+  "records": [
+    {
+      "pipeline": "xtts_v2",
+      "lang": "en",
+      "tier": "hard",
+      "trial": 1,
+      "status": "ok",
+      "words": 24,
+      "wav": "outputs/xtts_v2/en_hard.wav",
+      "ttfa_s": 3.04,
+      "total_s": 190.16,
+      "audio_s": 22.197,
+      "rtf": 8.567,
+      "wer": 0.5385,
+      "cosine": 0.866,
+      "asr_hyp": "Your Portfolio ₹27,635,237 was credited with ₹45,250 on 13 July, 2026.  An Anjali from 24 Hours Woken 24 Hours",
+      "signal": {
+        "rms": 0.11769,
+        "peak": 0.9516,
+        "silence_ratio": 0.282,
+        "clipped": false
+      },
+      "meta": {
+        "n_chunks": 24,
+        "cond_s": 0.4404296241700649,
+        "mode": "stream"
+      }
+    }
+  ]
+}
